@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Record Transaction</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+    <div class="navpic">
+        <nav>
+            <a href="main.html">Main</a>
+            <a href="record.html">Add Expense</a>
+            <a href="history.html">History</a>
+            <a href="index.html">Logout</a>
+        </nav>
+        <div class="formbox">
+<div class="about-section">
+    <h3>About This Expense Tracker</h3>
+    <p>Managing personal finances becomes effortless when you keep track of where your money goes. Using this expense tracker helps you:</p>
+    <ul>
+        <li><strong>Control Spending:</strong> Spot unnecessary daily expenses and stick to your budget.</li>
+        <li><strong>Boost Savings:</strong> Clearly see the gap between your income and expenses so you can save consistently.</li>
+        <li><strong>Stay Organized:</strong> Keep a timestamped record of every shilling earned and spent in one place.</li>
+        <li><strong>Make Better Financial Decisions:</strong> Plan ahead with an accurate picture of your real balance.</li>
+    </ul>
+</div>
+            <h2>Record Income or Expense</h2>
+            <form action="history.html">
+                <label>Type</label>
+                <select>
+                    <option>Income</option>
+                    <option>Expense</option>
+                </select>
+
+                <label>Amount</label>
+                <input type="number" required>
+
+                <lable>Description</lable>
+                <input type="text" required>
+
+                <lable>Date</lable>
+                <input type="date" required>
+                
+                <label>Time</label>
+                <input type="time" required>
+
+                <button type="submit">Save</button>
+
+            </form>
+
+        </div>
+    </div>
+
+</body>
+
+
+
+</html>
